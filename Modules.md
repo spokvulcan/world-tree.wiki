@@ -1,5 +1,3 @@
-# Modules
-
 A list of the main functionalities
 
 * **Core graph/tree** - linked data.
